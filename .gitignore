@@ -2,19 +2,19 @@
 # To publish a new file you must add it here on purpose. This keeps saves (.fm),
 # Xbox data, logs and personal files out of the repository by default.
 *
-!.gitignore
-!.gitattributes
-!README.md
-!LICENSE
-!CHANGELOG.md
-!SECURITY.md
-!Export-FMXboxSave.ps1
-!Export-FMXboxSave.bat
-!.github/
-!.github/ISSUE_TEMPLATE/
-!.github/ISSUE_TEMPLATE/bug_report.md
-!tools/
-!tools/check-before-commit.ps1
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/CHANGELOG.md
+!/SECURITY.md
+!/Export-FMXboxSave.ps1
+!/Export-FMXboxSave.bat
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/bug_report.md
+!/tools/
+!/tools/check-before-commit.ps1
 
 # Never publish these, even if they match a rule above
 *.fm
